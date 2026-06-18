@@ -1,0 +1,16 @@
+{
+  "refreshSeconds": 2,
+  "rightMargin": 18,
+  "bottomMargin": 18,
+  "codexProcessName": "Codex",
+  "codexWindowTitle": "Codex",
+  "environmentPanelName": "\u73af\u5883\u4fe1\u606f",
+  "environmentPanelLeftRatio": 0.55,
+  "environmentGap": 160,
+  "yieldBehindEnvironmentPanel": true,
+  "rightPanelLeftRatio": 0.35,
+  "rightPanelMinWidth": 220,
+  "rightPanelMinHeight": 300,
+  "opacity": 0.98,
+  "standaloneWidth": 300
+}
