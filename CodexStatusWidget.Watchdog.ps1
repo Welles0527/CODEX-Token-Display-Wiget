@@ -34,13 +34,10 @@ function Start-Widget {
         return
     }
 
-    Start-Process powershell.exe -ArgumentList @(
-        "-NoProfile",
-        "-ExecutionPolicy", "Bypass",
-        "-WindowStyle", "Hidden",
-        "-STA",
-        "-File", "`"$script:WidgetScript`""
-    ) -WindowStyle Hidden -WorkingDirectory $script:WidgetRoot | Out-Null
+    $shell = New-Object -ComObject WScript.Shell
+    $shell.CurrentDirectory = $script:WidgetRoot
+    $command = "powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -STA -File `"$script:WidgetScript`""
+    $shell.Run($command, 0, $false) | Out-Null
 }
 
 try {
